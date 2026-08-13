@@ -1,4 +1,4 @@
-# Emotion-Aware Music Robot
+# Emotion-Aware Music system
 
 An educational Streamlit project that detects a facial expression, recommends a local music track, recognises simple MediaPipe hand gestures, and can send movement commands to an Arduino/ESP32 over serial.
 
