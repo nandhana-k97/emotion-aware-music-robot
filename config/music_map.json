@@ -1,0 +1,9 @@
+{
+  "angry": {"title": "Calming track", "file": "calm.mp3", "message": "Try slower, calming music."},
+  "disgust": {"title": "Reset track", "file": "calm.mp3", "message": "A neutral reset track is recommended."},
+  "fear": {"title": "Reassuring track", "file": "calm.mp3", "message": "Try soft, reassuring music."},
+  "happy": {"title": "Celebration track", "file": "happy.mp3", "message": "Keep the positive energy going."},
+  "neutral": {"title": "Focus track", "file": "focus.mp3", "message": "A light focus track is recommended."},
+  "sad": {"title": "Uplifting track", "file": "uplifting.mp3", "message": "Try an uplifting track."},
+  "surprise": {"title": "Bright track", "file": "happy.mp3", "message": "Try a bright, upbeat track."}
+}
